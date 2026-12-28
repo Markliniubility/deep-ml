@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T08:40:18.393Z",
+  "generated_at": "2026-12-28T08:53:28.559Z",
   "items": {
     "problem:885": {
       "kind": "problem",
@@ -13,6 +13,19 @@
       "last_pushed_at": "2026-12-28T08:40:13.702Z",
       "language": "python",
       "lines": 13
+    },
+    "problem:886": {
+      "kind": "problem",
+      "id": "886",
+      "title": "Run One Training Step: Forward, Loss, Backward, Optimizer",
+      "difficulty": "easy",
+      "category": "Pytorch",
+      "url": "https://www.deep-ml.com/problems/886",
+      "path": "problems/0886-run-one-training-step-forward-loss-backward-optimizer",
+      "first_solved_at": "2026-12-28T08:53:27.077Z",
+      "last_pushed_at": "2026-12-28T08:53:27.077Z",
+      "language": "python",
+      "lines": 16
     }
   }
 }
